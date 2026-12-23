@@ -109,9 +109,9 @@ body {
 			<div id="status-notice"></div>
 		</div>
 
-		<script src="index.js?v=1.0.1-bef36f7"></script>
+		<script src="index.js?v=1.2.0-360d4f8"></script>
 		<script>
-const GODOT_CONFIG = {"args":["--main-pack","index.pck"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":37167116,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":["--main-pack","index.pck"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":37183704,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
@@ -206,7 +206,7 @@ const engine = new Engine(GODOT_CONFIG);
 			async function worker() {
 				while (next * size < pack.length) {
 					const n = next++;
-					const path = 'game-bef36f7-' + String(n).padStart(2, '0');
+					const path = 'game-360d4f8-' + String(n).padStart(2, '0');
 					const response = await fetch(path);
 					if (!response.ok) throw new Error('Oyun indirilemedi. Sayfayı yenile.');
 					const part = new Uint8Array(await response.arrayBuffer());
